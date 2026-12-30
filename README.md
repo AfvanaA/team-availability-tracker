@@ -42,12 +42,13 @@ team-availability-tracker/
     └── script.js
 ```
 
+
 ## Installation and Setup
 
 1. Clone the repository:
 
 ```bash
-https://github.com/Afvana/team-availability-tracker
+git clone https://github.com/Afvana/team-availability-tracker.git
 ```
 
 2. Open the project folder:
